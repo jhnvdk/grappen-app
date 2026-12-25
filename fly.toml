@@ -14,7 +14,7 @@ primary_region = "ams"
   force_https = true
   # Altijd één machine aan laten: de stand staat in het geheugen
   # en telefoons houden een WebSocket open.
-  auto_stop_machines = "off"
+  auto_stop_machines = true
   auto_start_machines = true
   min_machines_running = 1
 
