@@ -39,7 +39,7 @@ Je kunt de app op elke Node-host draaien, zoals Render, Railway, Fly.io of een e
 
 ### Fly.io (aanbevolen)
 
-`fly.toml` staat klaar: regio Amsterdam, één machine die altijd aan staat, een volume op `/data` en een health check op `/health`.
+`fly.toml` staat klaar: regio Amsterdam, één machine die stopt als niemand verbonden is en bij het eerste bezoek weer start, een volume op `/data` en een health check op `/health`.
 
 ```bash
 brew install flyctl

@@ -12,11 +12,12 @@ primary_region = "ams"
 [http_service]
   internal_port = 3000
   force_https = true
-  # Altijd één machine aan laten: de stand staat in het geheugen
-  # en telefoons houden een WebSocket open.
-  auto_stop_machines = true
+  # De machine stopt als er geen verbindingen meer zijn en start weer bij
+  # het eerste bezoek. Open pagina's houden via hun WebSocket de machine wakker.
+  # De stand wordt bij het stoppen opgeslagen in DATA_FILE.
+  auto_stop_machines = "stop"
   auto_start_machines = true
-  min_machines_running = 1
+  min_machines_running = 0
 
   [[http_service.checks]]
     grace_period = "10s"
